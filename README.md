@@ -56,6 +56,12 @@ licence:
 | Mannequin, 5 GOP | V3C MIV MPI profile | InterDigital |
 | S41C2RAR05 footprod, 1 GOP | V3C V-PCC profile | XDprod |
 
+## Cloning
+
+The test content is stored with [Git LFS](https://git-lfs.com/). Run `git lfs install` before
+cloning, or `git lfs pull` in an existing clone. Without it, the `.zip`, `.bit` and `.bin` files are
+small text pointers instead of the content, and the test sequences do not open.
+
 ## Installing
 
 ### On the test device
