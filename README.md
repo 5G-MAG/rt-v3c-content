@@ -98,6 +98,11 @@ The zip files in the `on-server-data/V3Ctest` folder hold the same V3C content (
 encapsulated and segmented for DASH, for remote tests. Unzip them on the DASH server; the unzipped
 content is ready to copy as it is to the right location for the server's set-up.
 
+The zip files have no top-level folder: unzip each one into a folder named after the zip (for
+example `V3Ctest/DanceB_4GOP_V19/stream.mpd`), because `library.json` refers to
+`V3Ctest/<package name>/stream.mpd`. Unzipping all three into one folder overwrites `stream.mpd` and
+`init.mp4`.
+
 - Mannequin_QP32-32_5GOP_V19.zip: a 5 GOP MIV encoded bitstream
 - S41C2RAR05_footprod_1GOP_R24.zip: a 1 GOP V-PCC encoded bitstream
 - DanceB_4GOP_V19.zip: a 4 GOP MIV encoded bitstream
