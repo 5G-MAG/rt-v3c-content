@@ -130,6 +130,11 @@ use these fields:
 - `Url`: the URL of the DASH `.mpd` file, for example "XXX/S41C2RAR05_footprod_1GOP_R24/stream.mpd",
   where XXX depends on how the server is configured (for example "V3Ctest").
 
+`Title`, `Description` and `Environment` are optional fields of each playlist entry, ignored by
+readers that do not know them. `Title` is a short display name, `Description` is one line saying
+what the sequence shows, and `Environment` names a backdrop the player may use (the Unity player
+knows `stadium`).
+
 ## Contributing
 
 Contributions are welcome. How to raise an issue, fork the repository and open a pull request, and
